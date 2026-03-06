@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Визитка в ТОП-ИТ</title>
+    <link rel="stylesheet" href="/assets/style.css">
+</head>
+
+<body>
+
+    <header class="top-bar">
+        <div class="container top-content">
+            <div class="logos">
+                <a href="https://itr.tpu.ru"><img src="/assets/images/tpu1.svg" alt="ИШИТР"></a>
+                <a href="https://tpu.ru"><img src="/assets/images/main_full.svg" alt="ТПУ"></a>
+            </div>
+        </div>
+    </header>
+
+    <header class="hero">
+        <div class="container">
+            <img src="/assets/images/IMG_9986.jpg" alt="Профиль" class="profile-img drop-img">
+            <h1 class="drop">Привет, меня зовут Клименко Станислав</h1>
+            <p class="subtitle drop">Студент группы 8В51</p>
+            <p class="question drop">Почему я должен поступить в ТОП-ИТ?</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="section hidden">
+            <h2>1. Хочу прогрессировать в сфере IT</h2>
+            <p>
+                Для меня важно не просто изучать программирование, а постоянно совершенствовать свои навыки,
+                работать над реальными проектами и взаимодействовать с профессионалами отрасли.
+                Я хочу находиться в среде, которая мотивирует двигаться вперед и ставить амбициозные цели.
+            </p>
+            <div class="card">
+                <img src="/assets/images/1.jpg" alt="IT развитие">
+            </div>
+        </section>
+
+        <section class="section hidden">
+            <h2>2. Я получу навыки, которые нужны рынку прямо сейчас</h2>
+            <p>
+                Современный рынок IT требует не только теории, но и уверенных практических навыков.
+                Обучение в ТОП-ИТ позволит мне работать над реальными задачами, развивать Hard Skills,
+                участвовать в проектах и получать опыт, который востребован уже сегодня.
+            </p>
+            <div class="card">
+                <img src="/assets/images/2.jpg" alt="Навыки">
+            </div>
+        </section>
+
+        <section class="section hidden">
+            <h2>3. Новый опыт</h2>
+            <p>
+                Преподаватели «ТОП-ИТ» — это не только профессора ТПУ,
+                но и действующие эксперты, лидеры цифровой индустрии. Для меня это возможность учиться на
+                их реальном опыте, понимать свои ошибки и получить наставничество.
+            </p>
+            <div class="card">
+                <img src="/assets/images/3.png" alt="Опыт">
+            </div>
+        </section>
+        <section class="section hidden">
+            <h2>Каким я вижу своё будущее в сфере IT?</h2>
+
+            <p>
+                Честно признаться, не знаю, кем я буду в будущем, но мне очень бы хотелось
+                пойти именно по той специальности, по которой я сейчас учусь, потому что 
+                мне это очень интересно.
+            </p>
+
+            <p>
+                Моя цель: это работать в крупной IT-компании, приходить в офис за свое рабочее
+                место и наслаждаться атмосферой, когда ты с командой создаешь какой-то продукт.
+            </p>
+
+            <div class="card">
+                <img src="/assets/images/4.png" alt="Будущее в IT">
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const elements = document.querySelectorAll('.hidden');
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        });
+
+        elements.forEach(el => observer.observe(el));
+    </script>
+
+    <footer class="footer">
+        <div class="container">
+            <h3>Контактная информация</h3>
+            <p>Email: ssk72@tpu.ru</p>
+            <p>Группа: 8В51</p>
+            <div class="socials">
+                <a href="https://t.me/kla1m3n" target="_blank">
+                    <img src="/assets/images/telegram.png" alt="Telegram">
+                </a>
+
+                <a href="https://vk.com/kla1m3n" target="_blank">
+                    <img src="/assets/images/vk.png" alt="VK">
+                </a>
+                <a href="https://github.com/kla1m3n">
+                    <img src="/assets/images/github-logo.png" alt="GitHub">
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
